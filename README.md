@@ -10,6 +10,9 @@ An interactive world map of about 900 of the world's most famous nature and adve
 - **Legendary sights** are the few non-nature places included, and only at fame 10.
 - Fame, intensity, best months, booking and public-transport notes are editorial estimates. Check with official sources before you go.
 
+## Themes
+🌌 Dark skies · 📅 Natural events (with an "On this month" filter) · 🏊 Wild swimming · 🎬 Film locations · 👽 Otherworldly. Each tagged place has a short tip for that theme.
+
 ## Categories
 Wildlife & wonders · Water · Mountain & air · Snow & ice · Hike · Legendary sight
 
